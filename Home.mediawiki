@@ -1,0 +1,9 @@
+Welcome to the SiteProfilerScripts wiki!
+
+Webアプリケーションの画面遷移とHTTP通信を記録・解析するFiddlerエクステンション「SiteProfiler」の実用サンプルレポートスクリプトです。
+
+Fiddlerは
+
+SiteProfilerは
+
+で配布しています。
