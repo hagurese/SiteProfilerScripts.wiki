@@ -2,8 +2,8 @@ Welcome to the SiteProfilerScripts wiki!
 
 Webアプリケーションの画面遷移とHTTP通信を記録・解析するFiddlerエクステンション「SiteProfiler」の実用サンプルレポートスクリプトです。
 
-Fiddlerは
+Fiddlerは、http://www.telerik.com/fiddler
 
-SiteProfilerは
+SiteProfilerは、http://www.hagurese.net/factory/action/detail/2
 
 で配布しています。
